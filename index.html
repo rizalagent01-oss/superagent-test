@@ -3,10 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laman Web Pertama Saya</title>
+  <title>Moringa Balik Pulau — Moringa Dari Kebun Sendiri</title>
+  <meta name="description" content="Moringa segar yang ditanam, dituai dan diproses sendiri di Balik Pulau. Tanpa baja kimia, tanpa racun perosak.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- Foto latar: moringa oleh David Clode, Unsplash (https://unsplash.com/photos/fz7nSSfQDZo) -->
 </head>
 <body>
-  <h1>Laman Web Pertama Saya</h1>
+  <section class="hero" aria-labelledby="hero-title">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#" aria-label="Moringa Balik Pulau — Laman Utama">
+          <span class="logo-badge">
+            <span class="logo-word">Mor<svg class="logo-leaf" viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M12 31V11" fill="none" stroke="#2f6b2f" stroke-width="2" stroke-linecap="round"/><path d="M12 17C6.5 17 4 14 4 8.5 9.5 8.5 12 11.5 12 17Z" fill="#4c9a2a"/><path d="M12 22c5.5 0 8-3 8-8.5-5.5 0-8 3-8 8.5Z" fill="#3f7d22"/><path d="M12 11C9 11 7.5 9 7.5 6 10.5 6 12 8 12 11Z" fill="#6cbb3c"/></svg>nga</span>
+            <span class="logo-tagline">Balik Pulau</span>
+          </span>
+        </a>
+
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Buka menu navigasi">
+        <label class="nav-burger" for="nav-toggle">
+          <span></span><span></span><span></span>
+        </label>
+
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a class="nav-link is-active" href="#" aria-current="page">Utama</a></li>
+            <li><a class="nav-link" href="#">Kedai</a></li>
+            <li><a class="nav-link" href="#">Kategori</a></li>
+            <li><a class="nav-link" href="#">Hubungi Kami</a></li>
+            <li><a class="nav-link" href="#">Tentang Kami</a></li>
+          </ul>
+          <button class="nav-search" type="button" aria-label="Cari">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container hero-body">
+      <h1 class="hero-title" id="hero-title">Moringa Dari<br>Kebun Sendiri</h1>
+      <p class="hero-subtitle">Ditanam, dituai dan diproses di Balik Pulau</p>
+      <p class="hero-badge"><span class="badge-icon" aria-hidden="true">&#127793;</span>Tanpa Baja Kimia, Tanpa Racun Perosak</p>
+      <a class="btn-cta" href="#">Lihat Produk</a>
+    </div>
+  </section>
 </body>
 </html>
